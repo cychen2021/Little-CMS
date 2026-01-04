@@ -3,7 +3,7 @@ project(
   'c',
   version: '2.17',
   meson_version: '>=0.52.0',
-  # default_options: ['c_std=c99']
+  default_options : ['default_library=static']
 )
 
 version_components = meson.project_version().split('.')
